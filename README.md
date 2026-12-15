@@ -47,6 +47,16 @@ sudo udevadm control --reload && sudo udevadm trigger
 
 برنامج لينكس لا يحدّث نفسه: لتثبيت نسخة جديدة، حمّلها وثبّتها بنفس الطريقة.
 
+## التحميل (ماك)
+
+### [⬇ تحميل TSPointerStudio.dmg](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.dmg) — لأجهزة ماك بشريحة Apple وبمعالج Intel
+
+1. افتح الملف بعد التحميل، واسحب **TSPointer Studio** إلى مجلد **Applications**.
+2. أول مرة تفتح البرنامج سيرفض الماك تشغيله. افتح **System Settings ← Privacy & Security**، انزل إلى الأسفل واضغط **Open Anyway**.
+3. أول مرة فقط: من إعدادات البلوتوث في الماك، اختر **TSPointer** لربط المؤشر (بدون رقم سري).
+
+العدسة المكبّرة تطلب مرة واحدة إذناً بتسجيل الشاشة. برنامج الماك لا يحدّث نفسه: لتثبيت نسخة جديدة، حمّلها وثبّتها بنفس الطريقة.
+
 </div>
 
 ---
@@ -89,6 +99,16 @@ The app updates itself when a new version is released.
 For other distributions (Fedora, Arch…): [⬇ TSPointerStudio.AppImage](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.AppImage). Make it executable, then open it; step 2 is the same.
 
 The Linux app does not update itself: to get a new version, download and install it the same way.
+
+## Download (Mac)
+
+### [⬇ Download TSPointerStudio.dmg](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.dmg) — Apple-chip and Intel Macs
+
+1. Open the file once it has downloaded, and drag **TSPointer Studio** to the **Applications** folder.
+2. The first time you open the app, macOS refuses to start it. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+3. The first time only: in the Mac's Bluetooth settings, choose **TSPointer** to pair the pointer (no PIN).
+
+The magnifier asks once for permission to record the screen. The Mac app does not update itself: to get a new version, download and install it the same way.
 
 ---
 
