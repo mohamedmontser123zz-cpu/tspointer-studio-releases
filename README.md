@@ -16,6 +16,37 @@
 
 البرنامج يحدّث نفسه تلقائياً عند صدور نسخة جديدة.
 
+## التحميل (لينكس)
+
+### [⬇ تحميل TSPointerStudio.deb](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.deb) — أوبنتو وديبيان
+
+1. افتح الطرفية (Terminal) في مجلد التحميل، وثبّت البرنامج:
+
+<div dir="ltr">
+
+```bash
+sudo apt install ./TSPointerStudio.deb
+```
+
+</div>
+
+2. مرة واحدة فقط: اسمح للبرنامج بالاتصال بالمؤشر، ثم أطفئ المؤشر وشغّله:
+
+<div dir="ltr">
+
+```bash
+echo 'KERNEL=="hidraw*", KERNELS=="0005:E502:A111.*", TAG+="uaccess"' | sudo tee /etc/udev/rules.d/70-tspointer.rules
+sudo udevadm control --reload && sudo udevadm trigger
+```
+
+</div>
+
+3. افتح **TSPointer Studio** مرة واحدة من قائمة البرامج. بعدها يبدأ مع الكمبيوتر ويبقى في الخلفية بجانب الساعة.
+
+للتوزيعات الأخرى (فيدورا، آرتش…): [⬇ TSPointerStudio.AppImage](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.AppImage). اجعله قابلاً للتشغيل ثم افتحه، والخطوة 2 كما هي.
+
+برنامج لينكس لا يحدّث نفسه: لتثبيت نسخة جديدة، حمّلها وثبّتها بنفس الطريقة.
+
 </div>
 
 ---
@@ -35,6 +66,29 @@ Hold the pointer button and the screen reacts where you point: a spotlight, a ma
 3. The first time only: in Windows Bluetooth settings, choose **TSPointer** to pair the pointer (no PIN).
 
 The app updates itself when a new version is released.
+
+## Download (Linux)
+
+### [⬇ Download TSPointerStudio.deb](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.deb) — Ubuntu and Debian
+
+1. Open a terminal in the download folder and install it:
+
+   ```bash
+   sudo apt install ./TSPointerStudio.deb
+   ```
+
+2. Once only: let the app talk to the pointer, then switch the pointer off and on:
+
+   ```bash
+   echo 'KERNEL=="hidraw*", KERNELS=="0005:E502:A111.*", TAG+="uaccess"' | sudo tee /etc/udev/rules.d/70-tspointer.rules
+   sudo udevadm control --reload && sudo udevadm trigger
+   ```
+
+3. Open **TSPointer Studio** once from the applications menu. From then on it starts with the computer and stays in the background, in the tray.
+
+For other distributions (Fedora, Arch…): [⬇ TSPointerStudio.AppImage](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.AppImage). Make it executable, then open it; step 2 is the same.
+
+The Linux app does not update itself: to get a new version, download and install it the same way.
 
 ---
 
