@@ -47,6 +47,20 @@ sudo udevadm control --reload && sudo udevadm trigger
 
 برنامج لينكس لا يحدّث نفسه: لتثبيت نسخة جديدة، حمّلها وثبّتها بنفس الطريقة.
 
+## التحميل (ماك)
+
+### [⬇ تحميل TSPointerStudio.dmg](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.dmg)
+
+ملف واحد لأجهزة ماك بمعالجات Apple ومعالجات Intel.
+
+1. افتح الملف واسحب **TSPointer Studio** إلى مجلد **Applications**.
+2. أول مرة يرفض النظام فتح البرنامج: افتح **System Settings ← Privacy & Security**، انزل إلى أسفل الصفحة واضغط **Open Anyway**.
+3. أول مرة فقط: من إعدادات البلوتوث، اختر **TSPointer** لربط المؤشر.
+
+العدسة المكبّرة تطلب مرة واحدة الإذن بتسجيل الشاشة. برنامج ماك لا يحدّث نفسه: لتثبيت نسخة جديدة، حمّلها وثبّتها بنفس الطريقة.
+
+نسخة ماك جديدة: جُرّبت على أجهزة GitHub، ولم تُجرَّب بعد مع مؤشر حقيقي.
+
 </div>
 
 ---
@@ -89,6 +103,20 @@ The app updates itself when a new version is released.
 For other distributions (Fedora, Arch…): [⬇ TSPointerStudio.AppImage](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.AppImage). Make it executable, then open it; step 2 is the same.
 
 The Linux app does not update itself: to get a new version, download and install it the same way.
+
+## Download (Mac)
+
+### [⬇ Download TSPointerStudio.dmg](https://github.com/mohamedmontser123zz-cpu/tspointer-studio-releases/releases/latest/download/TSPointerStudio.dmg)
+
+One file for both Apple-chip and Intel Macs.
+
+1. Open the file and drag **TSPointer Studio** to the **Applications** folder.
+2. The first time, macOS refuses to open the app: open **System Settings → Privacy & Security**, scroll to the bottom, and click **Open Anyway**.
+3. The first time only: in Bluetooth settings, choose **TSPointer** to pair the pointer.
+
+The magnifier asks once for permission to record the screen. The Mac app does not update itself: to get a new version, download and install it the same way.
+
+The Mac version is new: it has been tested on GitHub's Macs, but not yet with a real pointer.
 
 ---
 
